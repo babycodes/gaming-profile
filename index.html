@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="DAUS GAMING - Profil gaming epik untuk anak-anak yang suka Free Fire, Block Blast, dan Roblox!" />
+    <title>DAUS GAMING 🎮 | Profil Gamer Epik</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Press+Start+2P&family=Bungee&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+    <!-- Animated background -->
+    <div class="bg-grid"></div>
+    <div class="floating-shapes">
+        <span class="shape shape-1">⭐</span>
+        <span class="shape shape-2">🎯</span>
+        <span class="shape shape-3">💎</span>
+        <span class="shape shape-4">⚡</span>
+        <span class="shape shape-5">🚀</span>
+        <span class="shape shape-6">🏆</span>
+        <span class="shape shape-7">💥</span>
+        <span class="shape shape-8">🔥</span>
+    </div>
+
+    <!-- Custom cursor follower -->
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">
+                <span class="logo-icon">🎮</span>
+                <span class="logo-text">DAUS<span class="logo-accent">GAMING</span></span>
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Buka menu">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active">Beranda</a></li>
+                <li><a href="#about" class="nav-link">Tentang</a></li>
+                <li><a href="#games" class="nav-link">Game</a></li>
+                <li><a href="#stats" class="nav-link">Statistik</a></li>
+                <li><a href="#achievements" class="nav-link">Trofi</a></li>
+                <li><a href="#contact" class="nav-link">Kontak</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-particles" id="heroParticles"></div>
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="badge-dot"></span>
+                <span>ONLINE SEKARANG</span>
+            </div>
+            <h1 class="hero-title">
+                <span class="title-line">HALO SEMUA,</span>
+                <span class="title-line gradient-text">SAYA DAUS</span>
+                <span class="title-line">SI GAMER! 👾</span>
+            </h1>
+            <p class="hero-subtitle">
+                Selamat datang di dunia gaming saya yang epik! Saya main <strong>Free Fire</strong>, <strong>Block Blast</strong>, dan <strong>Roblox</strong> setiap hari.
+                Yuk gabung buat Booyah, raih skor tertinggi, dan petualangan Roblox yang gila! 🚀
+            </p>
+            <div class="hero-cta">
+                <a href="#games" class="btn btn-primary">
+                    <span>Lihat Game Saya</span>
+                    <span class="btn-icon">🎯</span>
+                </a>
+                <a href="#about" class="btn btn-secondary">
+                    <span>Tentang Saya</span>
+                    <span class="btn-icon">✨</span>
+                </a>
+            </div>
+            <div class="hero-stats">
+                <div class="hero-stat">
+                    <div class="stat-num" data-target="1247">0</div>
+                    <div class="stat-label">Match Menang</div>
+                </div>
+                <div class="hero-stat">
+                    <div class="stat-num" data-target="86">0</div>
+                    <div class="stat-label">Trofi</div>
+                </div>
+                <div class="hero-stat">
+                    <div class="stat-num" data-target="523">0</div>
+                    <div class="stat-label">Jam Main</div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-character">
+            <div class="character-avatar">
+                <div class="avatar-ring"></div>
+                <div class="avatar-glow"></div>
+                <div class="avatar-inner">
+                    <div class="avatar-face">😎</div>
+                </div>
+                <div class="avatar-badge badge-lvl">LVL <span>42</span></div>
+                <div class="avatar-badge badge-pro">PRO</div>
+            </div>
+            <div class="character-orbit">
+                <div class="orbit-item">🔫</div>
+                <div class="orbit-item">⚔️</div>
+                <div class="orbit-item">🛡️</div>
+                <div class="orbit-item">🏹</div>
+            </div>
+        </div>
+        <a href="#about" class="scroll-indicator" aria-label="Gulir ke bawah">
+            <span class="scroll-mouse">
+                <span class="scroll-wheel"></span>
+            </span>
+            <span class="scroll-text">GULIR</span>
+        </a>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">// TENTANG SAYA</span>
+                <h2 class="section-title">Sang <span class="gradient-text">Legenda</span> Di Balik Layar</h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-card">
+                    <div class="card-icon">🎂</div>
+                    <h3>Umur</h3>
+                    <p>Gamer 11 tahun dengan mimpi BESAR!</p>
+                </div>
+                <div class="about-card">
+                    <div class="card-icon">🌍</div>
+                    <h3>Dari</h3>
+                    <p>Leveling up dari kamar HQ sendiri</p>
+                </div>
+                <div class="about-card">
+                    <div class="card-icon">🎮</div>
+                    <h3>Main Sejak</h3>
+                    <p>5+ tahun petualangan epik</p>
+                </div>
+                <div class="about-card">
+                    <div class="card-icon">❤️</div>
+                    <h3>Favorit</h3>
+                    <p>Free Fire, Block Blast & Roblox</p>
+                </div>
+            </div>
+            <div class="about-story">
+                <div class="story-card">
+                    <h3>🎯 Kisah Gaming Saya</h3>
+                    <p>
+                        Halo! Saya Daus, gamer muda yang hidupnya penuh Booyah di Free Fire, pecah rekor di Block Blast,
+                        dan menjelajah jutaan dunia di Roblox! Kalau nggak sekolah, saya pasti lagi turun ke Bermuda,
+                        bikin combo, atau bangun obby paling gila. Add saya yuk, kita mabar bareng! 🕹️🔥
+                    </p>
+                    <div class="story-tags">
+                        <span class="tag">#Booyah</span>
+                        <span class="tag">#BlockMaster</span>
+                        <span class="tag">#Oof</span>
+                        <span class="tag">#MabarYuks</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Games Section -->
+    <section id="games" class="games">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">// FAVORIT SAYA</span>
+                <h2 class="section-title">Game Yang Saya <span class="gradient-text">Sukai</span></h2>
+                <p class="section-subtitle">Pilih game dan ayo mabar bareng! 🎮🔥</p>
+            </div>
+            <div class="games-grid">
+                <!-- Free Fire -->
+                <article class="game-card" data-game="freefire">
+                    <div class="game-visual freefire">
+                        <div class="game-emoji">🔥</div>
+                        <div class="game-flames">
+                            <span></span><span></span><span></span><span></span><span></span>
+                        </div>
+                        <div class="game-crosshair ff-crosshair"></div>
+                        <div class="game-para">🪂</div>
+                    </div>
+                    <div class="game-info">
+                        <div class="game-meta">
+                            <span class="game-badge ff-badge">BATTLE ROYALE</span>
+                            <span class="game-rating">⭐⭐⭐⭐⭐</span>
+                        </div>
+                        <h3 class="game-title ff-title">FREE FIRE</h3>
+                        <p class="game-desc">
+                            50 pemain, satu yang bertahan — itulah aturannya! 🏆 Saya turun di area rame, loot cepat,
+                            dan jago clutch duel 1v4. Booyah! 🪂🔥
+                        </p>
+                        <ul class="game-features">
+                            <li>🎯 Jago headshot</li>
+                            <li>🏃 Master rush & zona</li>
+                            <li>👑 Juara Booyah</li>
+                        </ul>
+                        <div class="game-tags-row">
+                            <span class="game-tag">Level 65</span>
+                            <span class="game-tag">Heroic</span>
+                            <span class="game-tag">Squad</span>
+                        </div>
+                        <button class="btn btn-card ff-btn">
+                            <span>Loadout</span>
+                            <span class="btn-arrow">→</span>
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Block Blast -->
+                <article class="game-card featured" data-game="blockblast">
+                    <div class="featured-tag">⭐ PALING SERING DIMAINKAN</div>
+                    <div class="game-visual blockblast">
+                        <div class="game-emoji">🧩</div>
+                        <div class="bb-blocks">
+                            <span class="bb-block bb-b1"></span>
+                            <span class="bb-block bb-b2"></span>
+                            <span class="bb-block bb-b3"></span>
+                            <span class="bb-block bb-b4"></span>
+                            <span class="bb-block bb-b5"></span>
+                            <span class="bb-block bb-b6"></span>
+                        </div>
+                        <div class="bb-score">+999</div>
+                    </div>
+                    <div class="game-info">
+                        <div class="game-meta">
+                            <span class="game-badge bb-badge">PUZZLE</span>
+                            <span class="game-rating">⭐⭐⭐⭐⭐</span>
+                        </div>
+                        <h3 class="game-title bb-title">BLOCK BLAST</h3>
+                        <p class="game-desc">
+                            Ketuk, geser, ledakkan! 🧩 Pasangkan blok, bersihkan baris, dan kejar skor tertinggi.
+                            Saya master combo dan chain reaction! 💥
+                        </p>
+                        <ul class="game-features">
+                            <li>🧠 Otak encer: 9000+</li>
+                            <li>💯 Raja combo</li>
+                            <li>🏅 Top 1% dunia</li>
+                        </ul>
+                        <div class="game-tags-row">
+                            <span class="game-tag">Skor: 89.420</span>
+                            <span class="game-tag">Streak 47</span>
+                        </div>
+                        <button class="btn btn-card bb-btn">
+                            <span>Skor Tertinggi</span>
+                            <span class="btn-arrow">→</span>
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Roblox -->
+                <article class="game-card" data-game="roblox">
+                    <div class="game-visual roblox">
+                        <div class="game-emoji">🟦</div>
+                        <div class="rlx-cubes">
+                            <span></span><span></span><span></span>
+                            <span></span><span></span><span></span>
+                            <span></span><span></span><span></span>
+                        </div>
+                        <div class="rlx-bubble">oof</div>
+                    </div>
+                    <div class="game-info">
+                        <div class="game-meta">
+                            <span class="game-badge rlx-badge">IMAJINASI</span>
+                            <span class="game-rating">⭐⭐⭐⭐⭐</span>
+                        </div>
+                        <h3 class="game-title rlx-title">ROBLOX</h3>
+                        <p class="game-desc">
+                            Bangun, main, jelajah JUTAAN game! 🧱 Dari obby sampai simulator,
+                            tycoon sampai adopt me — kalau ada di Roblox, saya pasti main! oof! 🔊
+                        </p>
+                        <ul class="game-features">
+                            <li>🧱 Master tycoon</li>
+                            <li>🏠 Juara obby</li>
+                            <li>🎮 200+ game dimiliki</li>
+                        </ul>
+                        <div class="game-tags-row">
+                            <span class="game-tag">Robux: 12.500</span>
+                            <span class="game-tag">Level 100</span>
+                        </div>
+                        <button class="btn btn-card rlx-btn">
+                            <span>Profil</span>
+                            <span class="btn-arrow">→</span>
+                        </button>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section id="stats" class="stats">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">// STATISTIK PEMAIN</span>
+                <h2 class="section-title">Tingkat <span class="gradient-text">Kekuatan</span> Saya</h2>
+            </div>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon">⚡</div>
+                    <h3>Kecepatan</h3>
+                    <div class="stat-bar-wrap">
+                        <div class="stat-bar" data-percent="92">
+                            <span class="stat-value">92%</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">🎯</div>
+                    <h3>Akurasi</h3>
+                    <div class="stat-bar-wrap">
+                        <div class="stat-bar" data-percent="88">
+                            <span class="stat-value">88%</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">🧠</div>
+                    <h3>Strategi</h3>
+                    <div class="stat-bar-wrap">
+                        <div class="stat-bar" data-percent="95">
+                            <span class="stat-value">95%</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">💪</div>
+                    <h3>Stamina</h3>
+                    <div class="stat-bar-wrap">
+                        <div class="stat-bar" data-percent="78">
+                            <span class="stat-value">78%</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">🤝</div>
+                    <h3>Kerja Tim</h3>
+                    <div class="stat-bar-wrap">
+                        <div class="stat-bar" data-percent="97">
+                            <span class="stat-value">97%</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">🍀</div>
+                    <h3>Keberuntungan</h3>
+                    <div class="stat-bar-wrap">
+                        <div class="stat-bar" data-percent="83">
+                            <span class="stat-value">83%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section id="achievements" class="achievements">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">// HALL OF FAME</span>
+                <h2 class="section-title">Trofi <span class="gradient-text">Legendaris</span></h2>
+                <p class="section-subtitle">Klik trofinya buat lihat kemenangan epik! 🏆</p>
+            </div>
+            <div class="trophies-grid">
+                <div class="trophy" data-trophy="first">
+                    <div class="trophy-icon">🏆</div>
+                    <h4>Menang Pertama</h4>
+                    <p>Victory Royale!</p>
+                    <div class="trophy-shine"></div>
+                </div>
+                <div class="trophy unlocked" data-trophy="headshot">
+                    <div class="trophy-icon">🎯</div>
+                    <h4>Raja Headshot</h4>
+                    <p>100 headshot</p>
+                    <div class="trophy-shine"></div>
+                </div>
+                <div class="trophy unlocked" data-trophy="dragon">
+                    <div class="trophy-icon">🐉</div>
+                    <h4>Pembasmi Naga</h4>
+                    <p>Kalahkan bos</p>
+                    <div class="trophy-shine"></div>
+                </div>
+                <div class="trophy unlocked" data-trophy="speed">
+                    <div class="trophy-icon">⚡</div>
+                    <h4>Si Kencang</h4>
+                    <p>Selesai dalam 60 detik</p>
+                    <div class="trophy-shine"></div>
+                </div>
+                <div class="trophy" data-trophy="collector">
+                    <div class="trophy-icon">💎</div>
+                    <h4>Kolektor</h4>
+                    <p>??? - Terkunci</p>
+                    <div class="trophy-shine"></div>
+                </div>
+                <div class="trophy unlocked" data-trophy="legend">
+                    <div class="trophy-icon">👑</div>
+                    <h4>Legenda</h4>
+                    <p>Top 100 dunia</p>
+                    <div class="trophy-shine"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact / Join Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-card">
+                <div class="contact-decoration"></div>
+                <div class="contact-content">
+                    <span class="section-tag">// GABUNG SQUAD</span>
+                    <h2 class="section-title">Ayo <span class="gradient-text">Mabar Bareng!</span></h2>
+                    <p>Add saya, chat saya, atau ajak saya ke tim kamu. Teman baru adalah loot terbaik! 🎁</p>
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Nama Kamu</label>
+                            <input type="text" id="name" name="name" placeholder="Tag Gamer Keren" required />
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Kamu</label>
+                            <input type="email" id="email" name="email" placeholder="pemain@email.com" required />
+                        </div>
+                        <div class="form-group">
+                            <label for="game">Game Favorit</label>
+                            <select id="game" name="game" required>
+                                <option value="">-- Pilih satu --</option>
+                                <option value="freefire">🔥 Free Fire</option>
+                                <option value="blockblast">🧩 Block Blast</option>
+                                <option value="roblox">🟦 Roblox</option>
+                                <option value="all">🌟 Semuanya!</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Kirim Pesan!</label>
+                            <textarea id="message" name="message" rows="4" placeholder="Halo Daus! Ayo mabar..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-large">
+                            <span>Kirim Pesan</span>
+                            <span class="btn-icon">🚀</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+            <div class="socials">
+                <a href="#" class="social-link" aria-label="Discord"><span>💬</span><span>Discord</span></a>
+                <a href="#" class="social-link" aria-label="Twitch"><span>🎥</span><span>Twitch</span></a>
+                <a href="#" class="social-link" aria-label="YouTube"><span>▶️</span><span>YouTube</span></a>
+                <a href="#" class="social-link" aria-label="Instagram"><span>📷</span><span>Insta</span></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="logo-icon">🎮</span>
+                    <span class="logo-text">DAUS<span class="logo-accent">GAMING</span></span>
+                </div>
+                <p>Dibuat dengan 💜 oleh Daus | Gamer Level 42</p>
+                <p class="footer-small">© 2026 DAUS GAMING. Hak cipta dilindungi. Terus bermain, teman-teman! 🎮✨</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Notification container -->
+    <div class="notification" id="notification">
+        <span class="notification-icon">🎉</span>
+        <span class="notification-text">Pesan terkirim! Sampai jumpa di game!</span>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
